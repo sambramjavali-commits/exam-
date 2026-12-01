@@ -1,7 +1,8 @@
 import sys
 def payments(name,liters,Price,costumers):
-    total =liters * Price * costumers
-    return total
+    total =liters * Price 
+    total_price = total*costumers
+    return total , total_price
 if __name__ == "__main__":
     name = (sys.argv[1])
     liters = int(sys.argv[2])
