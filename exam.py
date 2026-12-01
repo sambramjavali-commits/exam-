@@ -3,9 +3,9 @@ def payments(name,liters,Price):
     total =liters * Price
     return total
 if __name__ == "__main__":
-    name = (sys.argv[1])
-    liters = int(sys.argv[2])
-    Price=int(sys.argv[3])
+    name = (sys.argv[0])
+    liters = int(sys.argv[1])
+    Price=int(sys.argv[2])
     total = payments(name, liters, Price)
     print("name:",name)
     print("liters:",liters)
