@@ -7,7 +7,7 @@ if __name__ == "__main__":
     liters = int(sys.argv[2])
     Price=int(sys.argv[3])
     costumers =(sys.argv[4])
-    total = payments(name, liters, Price)
+    total = payments(name, liters, Price,costumers)
     print("name:",name)
     print("liters:",liters)
     print("price:",Price)
